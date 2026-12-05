@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scholar Point — Class 6–10 Bangla & English Learning Hub</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Sora:wght@400;500;600;700&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Sora', 'Tiro Bangla', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .bangla-text {
+      font-family: 'Tiro Bangla', 'Sora', serif;
+    }
+    .brand-font {
+      font-family: 'Cinzel', 'Tiro Bangla', serif;
+      letter-spacing: 0.03em;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Navbar -->
+  <header class="bg-gradient-to-r from-indigo-700 via-indigo-600 to-emerald-600 text-white shadow-md sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <div class="w-11 h-11 rounded-xl bg-white p-1.5 shadow-md ring-2 ring-white/60 flex items-center justify-center shrink-0">
+          <svg viewBox="0 0 64 64" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 46C16 42 25 43 32 50C39 43 48 42 56 46V51C48 47 39 48 32 55C25 48 16 47 8 51V46Z" fill="#1E3A8A"/>
+            <path d="M18 40C14 33 17 24 25 21C29 19 30 14 27 11C21 15 16 23 20 33L26 42" stroke="#1E40AF" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M35 42V20H43C48 20 51 23 51 27.5C51 32 48 35 43 35H35" stroke="#2563EB" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M43 9C45 12 45 15 43 17C41 15 41 12 43 9Z" fill="#D97706"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="text-xl font-extrabold tracking-tight leading-none brand-font">Scholar Point</h1>
+          <p class="text-xs text-indigo-100 mt-0.5 bangla-text">Class 6–10 • বাংলা ও ইংরেজি প্রস্তুতি</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 w-full sm:w-auto">
+        <div class="relative flex-1 sm:w-64">
+          <i data-lucide="search" class="w-4 h-4 text-indigo-200 absolute left-3 top-1/2 -translate-y-1/2"></i>
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="টপিক খুঁজুন (যেমন: Tense, সন্ধি)..."
+            class="w-full pl-9 pr-3 py-1.5 rounded-lg bg-white/15 border border-white/25 text-sm text-white placeholder-indigo-200 focus:outline-none focus:bg-white/25 bangla-text"
+          />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-6xl w-full mx-auto px-4 py-6 flex-1 space-y-6">
+
+    <!-- Hero / Quick Intro -->
+    <section class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div>
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 mb-2">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> ১০০% ফ্রি লার্নিং প্ল্যাটফর্ম
+        </span>
+        <h2 class="text-2xl font-bold text-slate-900 bangla-text">ষষ্ঠ থেকে দশম শ্রেণির সম্পূর্ণ গাইড</h2>
+        <p class="text-sm text-slate-600 mt-1 bangla-text">তোমার শ্রেণি এবং বিষয় বেছে নিয়ে অধ্যায়ভিত্তিক শিট পড়ো, MCQ পরীক্ষা দাও এবং সৃজনশীল (CQ) অনুশীলন করো।</p>
+      </div>
+      <div class="flex items-center gap-3 bg-slate-50 px-4 py-3 rounded-xl border border-slate-200 shrink-0">
+        <div class="text-center px-2">
+          <div class="text-lg font-extrabold text-indigo-600">৬–১০</div>
+          <div class="text-[11px] text-slate-500 font-medium">শ্রেণি</div>
+        </div>
+        <div class="h-8 w-px bg-slate-200"></div>
+        <div class="text-center px-2">
+          <div class="text-lg font-extrabold text-emerald-600">২টি</div>
+          <div class="text-[11px] text-slate-500 font-medium">মূল বিষয়</div>
+        </div>
+        <div class="h-8 w-px bg-slate-200"></div>
+        <div class="text-center px-2">
+          <div class="text-lg font-extrabold text-amber-600">MCQ + CQ</div>
+          <div class="text-[11px] text-slate-500 font-medium">অনলাইন টেস্ট</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Controls: Class Selector & Subject Tabs -->
+    <section class="space-y-4">
+      <div>
+        <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">শ্রেণি নির্বাচন করো (Select Class)</label>
+        <div id="classButtons" class="flex flex-wrap gap-2"></div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white p-2.5 rounded-xl border border-slate-200 shadow-sm">
+        <div id="subjectTabs" class="flex items-center gap-2"></div>
+        <div id="modeTabs" class="flex items-center gap-1.5 bg-slate-100 p-1 rounded-lg"></div>
+      </div>
+    </section>
+
+    <!-- Dynamic Workspace Area -->
+    <section id="contentArea" class="min-h-[320px]"></section>
+
+  </main>
+
+  <!-- Study Sheet Modal -->
+  <div id="sheetModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between bg-indigo-50/70">
+        <div>
+          <span id="modalBadge" class="text-xs font-semibold text-indigo-700 bg-indigo-100 px-2.5 py-0.5 rounded-full"></span>
+          <h3 id="modalTitle" class="text-lg font-bold text-slate-900 mt-1 bangla-text"></h3>
+        </div>
+        <button id="closeModalBtn" type="button" class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-200 hover:text-slate-800 transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="modalBody" class="p-5 overflow-y-auto space-y-4 text-sm leading-relaxed text-slate-700 bangla-text"></div>
+      <div class="px-5 py-3 border-t border-slate-200 bg-slate-50 flex justify-end">
+        <button id="modalDoneBtn" type="button" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold rounded-lg transition">
+          পড়া শেষ হয়েছে
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Developer Details & App Download Section -->
+  <section class="max-w-6xl w-full mx-auto px-4 mt-4 mb-2">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <!-- Founder / Developer Details Card -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs flex flex-col justify-between">
+        <div>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 mb-2 bangla-text">
+            <i data-lucide="user-check" class="w-3.5 h-3.5"></i> উদ্যোক্তা ও ডেভেলপার পরিচিতি
+          </span>
+          <h3 class="text-lg font-bold text-slate-900 bangla-text">Scholar Point-এর নির্মাতা</h3>
+          <p class="text-sm text-slate-600 mt-1 bangla-text">
+            <strong class="text-slate-800">নাম:</strong> BM.Nabil •
+            <strong class="text-slate-800">পদবি:</strong> Founder
+          </p>
+          <p class="text-sm text-slate-600 mt-1 bangla-text">
+            ষষ্ঠ থেকে দশম শ্রেণির শিক্ষার্থীদের জন্য বিনামূল্যে মানসম্মত বাংলা ও ইংরেজি নোট, MCQ এবং সৃজনশীল প্রস্তুতির প্ল্যাটফর্ম।
+          </p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center gap-3 text-xs text-slate-600 bangla-text">
+          <span class="inline-flex items-center gap-1"><i data-lucide="mail" class="w-3.5 h-3.5 text-indigo-600"></i> <a href="mailto:nabilhussain262@gmail.com" class="hover:text-indigo-700 underline decoration-indigo-300">nabilhussain262@gmail.com</a></span>
+          <span class="inline-flex items-center gap-1"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-emerald-600"></i> Jhenaidah, Bangladesh</span>
+        </div>
+      </div>
+
+      <!-- App Download Card -->
+      <div class="bg-gradient-to-br from-indigo-700 via-indigo-600 to-emerald-600 text-white rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-white/15 text-amber-200 mb-2 bangla-text">
+            <i data-lucide="smartphone" class="w-3.5 h-3.5"></i> মোবাইল অ্যাপ
+          </span>
+          <h3 class="text-lg font-bold brand-font">Scholar Point App</h3>
+          <p class="text-sm text-indigo-100 mt-1 bangla-text">
+            মোবাইলে আরও দ্রুত স্টাডি শিট পড়তে ও অনলাইন MCQ পরীক্ষা দিতে আমাদের অ্যাপটি ডাউনলোড বা ইনস্টল করুন।
+          </p>
+        </div>
+        <div class="mt-4 flex flex-wrap items-center gap-2.5">
+          <button
+            id="directAppDownloadBtn"
+            type="button"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white text-indigo-700 hover:bg-indigo-50 text-xs sm:text-sm font-bold shadow-xs transition bangla-text"
+          >
+            <i data-lucide="download" class="w-4 h-4"></i> অ্যাপ ডাউনলোড করুন
+          </button>
+          <button
+            id="openAppModalBtn"
+            type="button"
+            class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-semibold transition bangla-text"
+          >
+            <i data-lucide="help-circle" class="w-3.5 h-3.5"></i> ইনস্টল গাইড
+          </button>
+        </div>
+        <p id="downloadToast" class="hidden mt-2 text-xs text-amber-200 font-medium bangla-text"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- App Download Modal -->
+  <div id="appModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full shadow-2xl overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between bg-indigo-50/70">
+        <h3 class="text-base font-bold text-slate-900 bangla-text">Scholar Point অ্যাপ ডাউনলোড</h3>
+        <button id="closeAppModalBtn" type="button" class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-200 hover:text-slate-800 transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-5 space-y-3 text-sm text-slate-700 bangla-text">
+        <p>নিচের যেকোনো পদ্ধতিতে মোবাইলে Scholar Point ব্যবহার করতে পারবেন:</p>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 space-y-1.5">
+          <p class="font-bold text-slate-900">১. Chrome থেকে সরাসরি অ্যাপ ইনস্টল:</p>
+          <p class="text-xs text-slate-600">Chrome ব্রাউজারের ডানদিকে উপরের <strong>⋮ (Menu)</strong> বাটনে চাপ দিয়ে <strong>"Add to Home screen" / "Install app"</strong> নির্বাচন করুন।</p>
+        </div>
+        <div class="bg-emerald-50/70 border border-emerald-200 rounded-xl p-3.5 space-y-2">
+          <p class="font-bold text-emerald-900">২. Android APK ফাইল (ভবিষ্যতে যুক্ত করুন):</p>
+          <p class="text-xs text-emerald-800">VS Code-এ আপনার Google Drive বা GitHub-এর `.apk` লিংকটি `APP_DOWNLOAD_URL`-এ বসিয়ে দিলেই সরাসরি ডাউনলোড হবে।</p>
+        </div>
+      </div>
+      <div class="px-5 py-3 border-t border-slate-200 bg-slate-50 flex justify-end">
+        <button id="appModalDoneBtn" type="button" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold rounded-lg transition bangla-text">
+          ঠিক আছে
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 mt-6">
+    <div class="max-w-6xl mx-auto px-4 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+      <p class="bangla-text">© ২০২৬ <strong class="text-slate-700">Scholar Point</strong> • সর্বস্বত্ব সংরক্ষিত।</p>
+      <p class="bangla-text">তৈরি করেছেন: <strong class="text-slate-700">BM.Nabil</strong></p>
+    </div>
+  </footer>
+
+  <script>
+    // ---------- Direct App Download Config (VS Code-এ আপনার APK ফাইল/লিংক এখানে বসান) ----------
+    // উদাহরণ: const APP_DOWNLOAD_URL = 'app/Scholar-Point.apk';
+    const APP_DOWNLOAD_URL = '';
+
+    // ---------- Curriculum Data (Class 6 to 10: Bangla & English) ----------
+    const CLASSES = [
+      { id: 6, label: 'Class 6 (ষষ্ঠ)' },
+      { id: 7, label: 'Class 7 (সপ্তম)' },
+      { id: 8, label: 'Class 8 (অষ্টম)' },
+      { id: 9, label: 'Class 9 (নবম)' },
+      { id: 10, label: 'Class 10 (দশম)' }
+    ];
+
+    const SUBJECTS = [
+      { id: 'bangla', label: 'বাংলা (Bangla)', icon: 'book-open' },
+      { id: 'english', label: 'ইংরেজি (English)', icon: 'languages' }
+    ];
+
+    const MODES = [
+      { id: 'sheets', label: 'স্টাডি শিট', icon: 'file-text' },
+      { id: 'mcq', label: 'MCQ পরীক্ষা', icon: 'check-circle-2' },
+      { id: 'cq', label: 'সৃজনশীল (CQ)', icon: 'pen-tool' }
+    ];
+
+    const CONTENT_DB = {
+      bangla: {
+        sheets: [
+          {
+            id: 'bn-s1',
+            classes: [6, 7, 8, 9, 10],
+            paper: 'বাংলা ২য় পত্র (ব্যাকরণ)',
+            title: 'ধ্বনি ও বর্ণ প্রকরণ (সহজ শিট)',
+            summary: 'স্বরধ্বনি, ব্যঞ্জনধ্বনি, মাত্রাভেদ এবং উচ্চারণ স্থান মনে রাখার শর্টকাট নিয়ম।',
+            points: [
+              'বাংলা বর্ণমালায় মোট ৫০টি বর্ণ রয়েছে (স্বরবর্ণ ১১টি, ব্যঞ্জনবর্ণ ৩৯টি)।',
+              'পূর্ণমাত্রার বর্ণ ৩২টি, অর্ধমাত্রার বর্ণ ৮টি এবং মাত্রাহীন বর্ণ ১০টি।',
+              'স্পর্শ ধ্বনি মোট ২৫টি (ক থেকে ম পর্যন্ত ৫টি বর্গে বিভক্ত)।',
+              'উষ্ম বা শিস ধ্বনি ৪টি: শ, ষ, স, হ।'
+            ]
+          },
+          {
+            id: 'bn-s2',
+            classes: [6, 7, 8, 9, 10],
+            paper: 'বাংলা ২য় পত্র (ব্যাকরণ)',
+            title: 'সন্ধি বিচ্ছেদ: স্বরসন্ধি ও ব্যঞ্জনসন্ধি',
+            summary: 'পরীক্ষায় বারবার আসা সন্ধি বিচ্ছেদের মূল সূত্র এবং উদাহরণ।',
+            points: [
+              'সন্ধি অর্থ মিলন—পাশাপাশি দুটি ধ্বনির মিলনকে সন্ধি বলে।',
+              'অ/আ + অ/আ = আ (যেমন: বিদ্যা + আলয় = বিদ্যালয়)।',
+              'অ/আ + ই/ঈ = এ (যেমন: শুভ + ইচ্ছা = শুভেচ্ছা)।',
+              'তৎ + হিত = তদ্ধিত, উৎ + চারণ = উচ্চারণ।'
+            ]
+          },
+          {
+            id: 'bn-s3',
+            classes: [8, 9, 10],
+            paper: 'বাংলা ১ম পত্র (গদ্য ও পদ্য)',
+            title: 'সৃজনশীল (CQ) লেখার সঠিক কাঠামো',
+            summary: 'ক, খ, গ ও ঘ নং প্রশ্নের নম্বর বণ্টন ও পূর্ণ নম্বর পাওয়ার কৌশল।',
+            points: [
+              'জ্ঞানমূলক (১ নম্বর): সরাসরি ১টি সম্পূর্ণ বাক্যে সঠিক উত্তর লিখতে হবে।',
+              'অনুধাবনমূলক (২ নম্বর): ২টি প্যারায় লিখুন—প্রথম প্যারায় মূল উত্তর, দ্বিতীয় প্যারায় ব্যাখ্যা।',
+              'প্রয়োগমূলক (৩ নম্বর): ৩টি প্যারা—মূল উত্তর, উদ্দীপকের সাথে মিল, এবং পাঠ্যবইয়ের আলোকে বিশ্লেষণ।',
+              'উচ্চতর দক্ষতা (৪ নম্বর): ৪টি প্যারায় যুক্তিসহ নিজস্ব সিদ্ধান্ত তুলে ধরুন।'
+            ]
+          },
+          {
+            id: 'bn-9-1',
+            classes: [9],
+            paper: 'বাংলা ১ম পত্র',
+            title: 'নবম শ্রেণির নতুন শিট',
+            summary: 'সংক্ষিপ্ত বিবরণ এখানে লিখুন',
+            pdfUrl: 'pdfs/class9.pdf'
+            'পয়েন্ট ১',
+              'পয়েন্ট ২'
+            ]
+        mcq: [
+          {
+            id: 'bn-q1',
+            question: 'বাংলা বর্ণমালায় অর্ধমাত্রার বর্ণ কয়টি?',
+            options: ['৭টি', '৮টি', '১০টি', '৩২টি'],
+            answer: 1,
+            explanation: 'বাংলা বর্ণমালায় অর্ধমাত্রার বর্ণ মোট ৮টি (স্বরবর্ণ ১টি—ঋ, এবং ব্যঞ্জনবর্ণ ৭টি)।'
+          },
+          {
+            id: 'bn-q2',
+            question: '‘বিদ্যালয়’ শব্দের সঠিক সন্ধি বিচ্ছেদ কোনটি?',
+            options: ['বিদ্যা + লয়', 'বিদ্য + আলয়', 'বিদ্যা + আলয়', 'বিদ্ + আলয়'],
+            answer: 2,
+            explanation: 'আ + আ = আ সূত্র অনুযায়ী বিদ্যা + আলয় = বিদ্যালয়।'
+          },
+          {
+            id: 'bn-q3',
+            question: '‘শুভেচ্ছা’ কোন সন্ধির উদাহরণ?',
+            options: ['ব্যঞ্জনসন্ধি', 'বিসর্গ সন্ধি', 'স্বরসন্ধি', 'নিপাতনে সিদ্ধ'],
+            answer: 2,
+            explanation: 'শুভ + ইচ্ছা = শুভেচ্ছা (অ + ই = এ), এটি স্বরসন্ধি।'
+          },
+          {
+            id: 'bn-q4',
+            question: 'সৃজনশীল প্রশ্নের ‘অনুধাবনমূলক’ অংশে কত নম্বর বরাদ্দ থাকে?',
+            options: ['১ নম্বর', '২ নম্বর', '৩ নম্বর', '৪ নম্বর'],
+            answer: 1,
+            explanation: 'জ্ঞানমূলক ১, অনুধাবন ২, প্রয়োগ ৩ এবং উচ্চতর দক্ষতায় ৪ নম্বর থাকে।'
+          }
+        ],
+        cq: [
+          {
+            id: 'bn-cq1',
+            topic: 'বাংলা ১ম পত্র • নৈতিকতা ও মানবিক মূল্যবোধ',
+            stimulus: 'রাফি স্কুল থেকে ফেরার পথে দেখল একজন অন্ধ বৃদ্ধ রাস্তা পার হতে পারছেন না। গাড়ির হর্ন শুনে বৃদ্ধ ভয় পাচ্ছিলেন। রাফি নিজের তাড়া থাকা সত্ত্বেও বৃদ্ধের হাত ধরে নিরাপদে রাস্তা পার করে দিল। বৃদ্ধ খুশি হয়ে রাফিকে দোয়া করলেন।',
+            questions: [
+              'ক) পরোপকার কাকে বলে?',
+              'খ) মানুষের প্রতি সহানুভূতিশীল হওয়া প্রয়োজন কেন?',
+              'গ) উদ্দীপকের রাফির আচরণে তোমার পাঠ্যবইয়ের কোন মানবিক গুণের প্রকাশ ঘটেছে? ব্যাখ্যা করো।',
+              'ঘ) “রাফির মতো উদ্যোগই একটি সুন্দর সমাজ গড়ে তুলতে পারে”—উদ্দীপকের আলোকে মূল্যায়ন করো।'
+            ],
+            modelAnswer: 'ক) নিজের স্বার্থ ত্যাগ করে অন্যের উপকার করাকে পরোপকার বলে।\nখ) মানুষ সামাজিক জীব হিসেবে একে অপরের ওপর নির্ভরশীল। বিপদে-আপদে অন্যের পাশে দাঁড়ালে সমাজে শান্তি ও ভালোবাসা বজায় থাকে।\nগ) উদ্দীপকে রাফির আচরণে পরোপকারিতা, দায়িত্ববোধ ও মানবিক সহানুভূতির প্রকাশ ঘটেছে। নিজের ব্যস্ততা ভুলে অসহায় মানুষের পাশে দাঁড়ানো প্রকৃত শিক্ষার অংশ।\nঘ) সমাজের প্রতিটি মানুষ যদি রাফির মতো সচেতন ও সহানুভূতিশীল হয়, তবে অসহায় মানুষগুলো নিরাপদ থাকবে এবং পারস্পরিক শ্রদ্ধাবোধ বাড়বে।'
+          }
+        ]
+      },
+      english: {
+        sheets: [
+          {
+            id: 'en-s1',
+            classes: [6, 7, 8, 9, 10],
+            paper: 'English 2nd Paper (Grammar)',
+            title: 'Complete Tense Mastery Chart',
+            summary: 'Present, Past, and Future Tense-এর ১২টি রূপ চেনার সহজ সূত্র ও উদাহরণ।',
+            points: [
+              'Present Indefinite: Subject + V1 (he/she/it হলে verb-এর সাথে s/es বসে)।',
+              'Present Continuous: Subject + am/is/are + Verb-ing (চলমান কাজ)।',
+              'Past Indefinite: Subject + V2 (অতীতে শেষ হওয়া কাজ, যেমন: I went to school)।',
+              'Future Indefinite: Subject + shall/will + V1 (ভবিষ্যতের কাজ)।'
+            ]
+          },
+          {
+            id: 'en-s2',
+            classes: [6, 7, 8, 9, 10],
+            paper: 'English 2nd Paper (Grammar)',
+            title: 'Parts of Speech & Preposition Rules',
+            summary: 'In, On, At এবং ৮ প্রকার Parts of Speech ব্যবহারের সহজ নিয়ম।',
+            points: [
+              'AT: নির্দিষ্ট সময় বা ছোট স্থানের আগে বসে (at 7:00 AM, at home)।',
+              'ON: দিন, তারিখ বা কোনো কিছুর ওপর স্পর্শ করে থাকলে (on Friday, on the table)।',
+              'IN: মাস, বছর, ঋতু বা বড় স্থানের আগে বসে (in 2026, in Dhaka)।',
+              'Adjective Noun বা Pronoun-কে বর্ণনা করে; Adverb Verb বা Adjective-কে বর্ণনা করে।'
+            ]
+          },
+          {
+            id: 'en-s3',
+            classes: [8, 9, 10],
+            paper: 'English 2nd Paper (Grammar)',
+            title: 'Voice Change (Active to Passive)',
+            summary: 'Tense অনুযায়ী Active থেকে Passive Voice রূপান্তরের মূল নিয়ম।',
+            points: [
+              'Object-কে Subject করুন এবং Subject-কে by + Object করুন।',
+              'মূল Verb-এর সবসময় Past Participle (V3) রূপ বসে।',
+              'Present Indefinite: am/is/are + V3 (e.g., Rice is eaten by me)।',
+              'Past Indefinite: was/were + V3 (e.g., The letter was written by him)।'
+            ]
+          }
+        ],
+        mcq: [
+          {
+            id: 'en-q1',
+            question: 'He ___ to school every day.',
+            options: ['go', 'goes', 'going', 'went'],
+            answer: 1,
+            explanation: 'Present Indefinite Tense-এ Subject 3rd person singular (He) হলে verb-এর সাথে es যুক্ত হয় (goes)।'
+          },
+          {
+            id: 'en-q2',
+            question: 'The meeting will start ___ 10:00 AM.',
+            options: ['in', 'on', 'at', 'by'],
+            answer: 2,
+            explanation: 'নির্দিষ্ট ঘড়ির সময়ের (exact time) আগে Preposition হিসেবে "at" বসে।'
+          },
+          {
+            id: 'en-q3',
+            question: 'Passive voice of "I write a letter" is:',
+            options: [
+              'A letter was written by me.',
+              'A letter is written by me.',
+              'A letter is being written by me.',
+              'A letter has written by me.'
+            ],
+            answer: 1,
+            explanation: 'Present Indefinite Active থেকে Passive করতে হলে am/is/are + V3 ব্যবহার করতে হয়।'
+          },
+          {
+            id: 'en-q4',
+            question: 'Which word is an Adjective in: "She is a brilliant student"?',
+            options: ['She', 'is', 'brilliant', 'student'],
+            answer: 2,
+            explanation: '"brilliant" শব্দটি student (Noun)-এর গুণ প্রকাশ করছে, তাই এটি Adjective।'
+          }
+        ],
+        cq: [
+          {
+            id: 'en-cq1',
+            topic: 'English 1st Paper • Reading Comprehension & Writing',
+            stimulus: 'Read the passage: "Trees are our best friends. They give us oxygen, fruits, shade, and wood. They also prevent soil erosion and keep the environment cool. Without trees, no living being can survive on Earth. So we should plant more trees around our homes and schools."',
+            questions: [
+              'a) What do trees give us?',
+              'b) Why are trees called our best friends?',
+              'c) How do trees protect our environment?',
+              'd) Write a short paragraph (4–5 sentences) on "The Importance of Tree Plantation".'
+            ],
+            modelAnswer: 'a) Trees give us oxygen, fruits, shade, and wood.\nb) Trees are called our best friends because they provide essential things for our survival, such as oxygen and food.\nc) Trees protect our environment by preventing soil erosion and keeping the air cool.\nd) Tree plantation is vital for human survival. Trees absorb carbon dioxide and release oxygen. They protect us from natural disasters and keep nature balanced. Every student should plant at least one tree each year.'
+          }
+        ]
+      }
+    };
+
+    // ---------- Application State ----------
+    const state = {
+      selectedClass: 8,
+      selectedSubject: 'bangla',
+      selectedMode: 'sheets',
+      searchQuery: '',
+      mcqSelections: {},
+      mcqSubmitted: false,
+      revealedCqIds: {},
+      cqNotes: {}
+    };
+
+    // ---------- Render Functions ----------
+    function renderControls() {
+      const classWrap = document.getElementById('classButtons');
+      classWrap.innerHTML = CLASSES.map(c => {
+        const active = state.selectedClass === c.id;
+        return `
+          <button
+            type="button"
+            data-class-id="${c.id}"
+            class="class-btn px-4 py-2 rounded-xl text-sm font-semibold transition border bangla-text ${
+              active
+                ? 'bg-emerald-600 text-white border-emerald-600 shadow-sm'
+                : 'bg-white text-slate-700 border-slate-200 hover:border-emerald-400 hover:bg-emerald-50/50'
+            }"
+          >${c.label}</button>
+        `;
+      }).join('');
+
+      const subjWrap = document.getElementById('subjectTabs');
+      subjWrap.innerHTML = SUBJECTS.map(s => {
+        const active = state.selectedSubject === s.id;
+        return `
+          <button
+            type="button"
+            data-subject-id="${s.id}"
+            class="subj-btn inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold transition bangla-text ${
+              active
+                ? 'bg-indigo-600 text-white shadow-xs'
+                : 'text-slate-600 hover:bg-slate-100'
+            }"
+          >
+            <i data-lucide="${s.icon}" class="w-4 h-4"></i>
+            ${s.label}
+          </button>
+        `;
+      }).join('');
+
+      const modeWrap = document.getElementById('modeTabs');
+      modeWrap.innerHTML = MODES.map(m => {
+        const active = state.selectedMode === m.id;
+        return `
+          <button
+            type="button"
+            data-mode-id="${m.id}"
+            class="mode-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs sm:text-sm font-semibold transition bangla-text ${
+              active
+                ? 'bg-white text-indigo-700 shadow-xs'
+                : 'text-slate-600 hover:text-slate-900'
+            }"
+          >
+            <i data-lucide="${m.icon}" class="w-3.5 h-3.5"></i>
+            ${m.label}
+          </button>
+        `;
+      }).join('');
+
+      document.querySelectorAll('.class-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.selectedClass = Number(btn.dataset.classId);
+          renderAll();
+        });
+      });
+
+      document.querySelectorAll('.subj-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.selectedSubject = btn.dataset.subjectId;
+          state.mcqSubmitted = false;
+          state.mcqSelections = {};
+          renderAll();
+        });
+      });
+
+      document.querySelectorAll('.mode-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.selectedMode = btn.dataset.modeId;
+          renderAll();
+        });
+      });
+    }
+
+    function renderSheets(subjectData) {
+      const q = state.searchQuery.trim().toLowerCase();
+      const filtered = subjectData.sheets.filter(sheet => {
+        const matchesClass = sheet.classes.includes(state.selectedClass);
+        const matchesSearch = !q || sheet.title.toLowerCase().includes(q) || sheet.summary.toLowerCase().includes(q) || sheet.paper.toLowerCase().includes(q);
+        return matchesClass && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        return `
+          <div class="bg-white rounded-2xl border border-slate-200 p-8 text-center bangla-text">
+            <p class="text-slate-600 font-medium">এই সার্চে বা শ্রেণিতে কোনো স্টাডি শিট পাওয়া যায়নি।</p>
+            <button id="clearSearchBtn" type="button" class="mt-3 px-4 py-2 bg-indigo-50 text-indigo-700 rounded-lg text-sm font-semibold hover:bg-indigo-100">সব শিট দেখুন</button>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          ${filtered.map(sheet => `
+            <article class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs hover:shadow-md transition flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 bangla-text">${sheet.paper}</span>
+                  <span class="text-xs text-slate-400 font-medium">Class ${state.selectedClass}</span>
+                </div>
+                <h3 class="text-base font-bold text-slate-900 bangla-text">${sheet.title}</h3>
+                <p class="text-sm text-slate-600 mt-1.5 bangla-text">${sheet.summary}</p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+                <span class="text-xs text-slate-500 bangla-text">${sheet.points.length}টি মূল পয়েন্ট</span>
+                <div class="flex items-center gap-1.5">
+                  ${
+                    sheet.pdfUrl
+                      ? `<a href="${sheet.pdfUrl}" target="_blank" rel="noopener" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 text-xs font-semibold transition bangla-text">
+                           <i data-lucide="file-down" class="w-3.5 h-3.5"></i> PDF
+                         </a>`
+                      : ''
+                  }
+                  <button
+                    type="button"
+                    data-sheet-id="${sheet.id}"
+                    class="open-sheet-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold transition bangla-text"
+                  >
+                    <i data-lucide="book-open-check" class="w-3.5 h-3.5"></i> শিট পড়ুন
+                  </button>
+                </div>
+              </div>
+            </article>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderMcq(subjectData) {
+      const questions = subjectData.mcq;
+      let score = 0;
+      if (state.mcqSubmitted) {
+        questions.forEach(q => {
+          if (state.mcqSelections[q.id] === q.answer) score++;
+        });
+      }
+
+      return `
+        <div class="max-w-3xl mx-auto space-y-4">
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 flex flex-wrap items-center justify-between gap-3 shadow-xs">
+            <div>
+              <h3 class="text-lg font-bold text-slate-900 bangla-text">অনলাইন MCQ মডেল টেস্ট (Class ${state.selectedClass})</h3>
+              <p class="text-xs text-slate-500 bangla-text">সঠিক উত্তর বাছাই করে নিচে "পরীক্ষা জমা দিন" বাটনে ক্লিক করুন।</p>
+            </div>
+            ${
+              state.mcqSubmitted
+                ? `<div class="px-4 py-2 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 font-bold text-sm bangla-text">
+                     ফলাফল: ${score} /${questions.length}
+                   </div>`
+                : `<span class="px-3 py-1 rounded-full bg-amber-50 text-amber-700 border border-amber-200 text-xs font-semibold bangla-text">মোট প্রশ্ন: ${questions.length}টি</span>`
+            }
+          </div>
+
+          ${questions.map((q, idx) => {
+            const picked = state.mcqSelections[q.id];
+            return `
+              <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs space-y-3">
+                <p class="font-bold text-slate-900 text-sm sm:text-base bangla-text">${idx + 1}.${q.question}</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  ${q.options.map((opt, optIdx) => {
+                    const isPicked = picked === optIdx;
+                    let cls = 'border-slate-200 bg-slate-50/70 hover:bg-indigo-50/60 text-slate-800';
+                    if (state.mcqSubmitted) {
+                      if (optIdx === q.answer) {
+                        cls = 'border-emerald-500 bg-emerald-50 text-emerald-900 font-semibold';
+                      } else if (isPicked && optIdx !== q.answer) {
+                        cls = 'border-rose-400 bg-rose-50 text-rose-900';
+                      }
+                    } else if (isPicked) {
+                      cls = 'border-indigo-600 bg-indigo-50 text-indigo-900 font-semibold ring-1 ring-indigo-600';
+                    }
+                    return `
+                      <button
+                        type="button"
+                        data-qid="${q.id}"
+                        data-opt="${optIdx}"
+                        ${state.mcqSubmitted ? 'disabled' : ''}
+                        class="mcq-opt-btn text-left px-3.5 py-2.5 rounded-xl border text-sm transition bangla-text ${cls}"
+                      >
+                        <span class="font-bold mr-1.5">${String.fromCharCode(65 + optIdx)}.</span> ${opt}
+                      </button>
+                    `;
+                  }).join('')}
+                </div>
+                ${
+                  state.mcqSubmitted
+                    ? `<div class="text-xs bg-slate-50 border border-slate-200 rounded-lg p-3 text-slate-700 bangla-text">
+                         <strong class="text-indigo-700">ব্যাখ্যা:</strong> ${q.explanation}
+                       </div>`
+                    : ''
+                }
+              </div>
+            `;
+          }).join('')}
+
+          <div class="flex items-center justify-end gap-3 pt-2">
+            ${
+              state.mcqSubmitted
+                ? `<button id="resetMcqBtn" type="button" class="px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-900 text-white text-sm font-semibold transition bangla-text">আবার পরীক্ষা দিন</button>`
+                : `<button id="submitMcqBtn" type="button" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold shadow-sm transition bangla-text">পরীক্ষা জমা দিন</button>`
+            }
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCq(subjectData) {
+      return `
+        <div class="max-w-3xl mx-auto space-y-4">
+          ${subjectData.cq.map(item => {
+            const revealed = Boolean(state.revealedCqIds[item.id]);
+            const draftNote = state.cqNotes[item.id] || '';
+            return `
+              <article class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs space-y-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-amber-50 text-amber-800 border border-amber-200 bangla-text">${item.topic}</span>
+                  <span class="text-xs text-slate-400 font-medium">Class ${state.selectedClass}</span>
+                </div>
+
+                <div class="bg-slate-50 border-l-4 border-indigo-500 p-4 rounded-r-xl text-sm text-slate-800 leading-relaxed bangla-text">
+                  <strong class="block text-xs uppercase tracking-wide text-indigo-600 mb-1">উদ্দীপক (Stimulus)</strong>
+                  ${item.stimulus}
+                </div>
+
+                <div class="space-y-1.5 text-sm text-slate-800 font-medium bangla-text">
+                  ${item.questions.map(q => `<p>${q}</p>`).join('')}
+                </div>
+
+                <div>
+                  <label class="block text-xs font-semibold text-slate-500 mb-1.5 bangla-text">এখানে তোমার উত্তর অনুশীলন করো (ঐচ্ছিক):</label>
+                  <textarea
+                    data-cq-note="${item.id}"
+                    rows="3"
+                    placeholder="ক, খ, গ বা ঘ-এর উত্তর লিখে প্র্যাকটিস করো..."
+                    class="cq-note-input w-full rounded-xl border border-slate-200 p-3 text-sm focus:outline-none focus:border-indigo-500 bangla-text"
+                  >${draftNote}</textarea>
+                </div>
+
+                <div class="flex items-center justify-between pt-1">
+                  <button
+                    type="button"
+                    data-cq-toggle="${item.id}"
+                    class="cq-toggle-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold transition bangla-text"
+                  >
+                    <i data-lucide="${revealed ? 'eye-off' : 'eye'}" class="
